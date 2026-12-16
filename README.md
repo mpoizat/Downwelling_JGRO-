@@ -81,3 +81,7 @@ Some notebooks create intermediate CSV files during execution. Run the relevant 
 If you use this code, please cite the associated article:
 
 https://doi.org/10.1029/2026JC025221
+
+## Contact :
+
+If you have any questions you can contact the corresponding author of the associated paper.
