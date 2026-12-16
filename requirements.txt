@@ -1,0 +1,15 @@
+# Python dependencies for the Downwelling_JGRO notebooks
+# Install with: python -m pip install -r requirements.txt
+
+numpy
+pandas
+matplotlib
+cmocean
+gsw
+xarray
+scipy
+statsmodels
+pymannkendall
+netCDF4
+jupyter
+ipykernel
