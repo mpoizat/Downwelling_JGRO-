@@ -58,7 +58,7 @@ The filenames referenced in the notebooks include:
 - `mto.csv`
 
 The `reanalysis.nc` file is a NetCDF dataset from the Copernicus Marine Service Baltic Sea Physics Reanalysis product. The notebook comments identify the product as `BALTICSEA_MULTIYEAR_PHY_003_011` and describe extraction at the location nearest to 59.82°N, 23.29°E (EPSG:4326).
-The 'mto.cs' is uploaded here but was obtained from FMI website https://en.ilmatieteenlaitos.fi/download-observations for the station Raasepori Jussarö.
+The 'mto.csv' is obtained from downloading wind data from FMI website https://en.ilmatieteenlaitos.fi/download-observations for the station Raasepori Jussarö.
 Obtain the required data from the relevant data providers and place each file in the expected working directory before running the corresponding notebook. Check the file paths and variable names in each notebook if your local data files are stored elsewhere.
 
 ## Reproducing the analyses
